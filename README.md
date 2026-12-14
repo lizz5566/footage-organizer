@@ -24,6 +24,16 @@ Built by a freelance video editor who got tired of renaming files by hand.
 - **Dry-run by default**; copy or move; never overwrites existing files
 - Zero dependencies, Python standard library only
 
+## 下载 Download
+
+**Windows 用户**：到 [Releases](https://github.com/lizz5566/footage-organizer/releases)
+下载 `footage-organizer.exe`，双击运行，把素材文件夹拖进窗口即可，不用装任何东西。
+（Windows 若弹安全警告，点「更多信息 → 仍要运行」。）
+
+**Windows**: grab `footage-organizer.exe` from
+[Releases](https://github.com/lizz5566/footage-organizer/releases),
+double-click, drag your footage folder in. Nothing to install.
+
 ## 用法 Usage
 
 需要 Python 3.8+。Requires Python 3.8+.
@@ -63,7 +73,7 @@ python organizer.py D:\素材 --project 采访 --template "{date}_{orig}.{ext}" 
 
 - [ ] 读取视频元数据里的真实拍摄时间（EXIF / QuickTime）
 - [ ] 图形界面，拖拽文件夹即可
-- [ ] 打包成 Windows exe，免装 Python
+- [x] 打包成 Windows exe，免装 Python（Go 版，见 Releases）
 - [ ] 按相机型号 / 分辨率再分一层
 
 ## 许可 License
